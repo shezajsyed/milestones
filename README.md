@@ -8,7 +8,6 @@ A third-person character controller, combat prototype and AI encounter built in 
 - **Milestone 1 Build:** https://github.com/shezajsyed/milestone1/releases/tag/v1.0
 - **Milestone 2 Video:** https://drive.google.com/file/d/1ScnQzkU4wYgCIlq3RkmVgAzv-RyOicm3/view?usp=sharing
 - **Milestone 3 Video:** https://drive.google.com/file/d/1G9Zp4i8d8FTQzBYZ7VnelRKeySSgPs_8/view?usp=sharing
-- **Milestone 3 Build:** Link pending
 
 - **Final Unity Play Build:** https://play.unity.com/en/games/32a1e0ce-85e1-467b-aa97-8450e1847a30/final-portfolio-build
 
