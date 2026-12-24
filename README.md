@@ -10,6 +10,8 @@ A third-person character controller, combat prototype and AI encounter built in 
 - **Milestone 3 Video:** https://drive.google.com/file/d/1G9Zp4i8d8FTQzBYZ7VnelRKeySSgPs_8/view?usp=sharing
 - **Milestone 3 Build:** Link pending
 
+- **Final Unity Play Build:** https://play.unity.com/en/games/32a1e0ce-85e1-467b-aa97-8450e1847a30/final-portfolio-build
+
 ## Controls
 
 | Action | Keyboard & Mouse | Gamepad |
